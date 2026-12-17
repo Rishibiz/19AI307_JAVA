@@ -1,27 +1,26 @@
-# Ex.No:2(D) MULTI-DIMENSIONAL ARRAY
+# Ex.No:3(D) STRING TOKENIZER IN JAVA
 
 ## AIM:
-To create a java program that returns the sum of all the values in a 2D array.
+To create a java program using StringTokenizer class that tokenizes a string "My name is Java Programming" on the basis of whitespace.
 
 ## ALGORITHM :
-1.	Start the program.
-2.	Import `Scanner` and define class `sum`
+1.	Start the Program
+2.	Import `Scanner` and `StringTokenizer` and define class `tok`
 3.	In `main`:
 -	a) Create `Scanner` object `sc`
--	b) Read `rows` and `cols` from user
--	c) Declare 2D array `arr[rows][cols]`
-4.	Populate `arr` using nested loops with user input
-5.	Initialize `sum` to `0`
-6.	Calculate the sum of all elements in `arr` using nested loops
-7.	Print "The sum of all values in the 2D array is: " + `sum`
-8.	End
+-	b) Initialize the string `str` as "My name is Java Programming"
+4.	Create a `StringTokenizer` object `token` to tokenize `str`
+5.	Use a `while` loop to iterate through tokens:
+-	a) Print each token using `token.nextToken()`
+6.	End
+
 
 
 
 ## PROGRAM:
  ```
 /*
-Program to implement a Multi Dimensional Array using Java
+Program to implement a String Tokenizer using Java
 Developed by: RISHI CHANDRAN R
 RegisterNumber: 212223043005
 */
@@ -29,46 +28,24 @@ RegisterNumber: 212223043005
 
 ## Sourcecode.java:
 ```
-import java.util.Scanner;
-
-public class LargestElement {
-    public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
-
-        int size = scanner.nextInt();
-        int[] array = new int[size];
-
-        for (int i = 0; i < size; i++) {
-            array[i] = scanner.nextInt();
-        }
-
-        int largest = array[0]; // Assume the first element is the largest initially
-
-        for (int i = 1; i < size; i++) {
-            if (array[i] > largest) {
-                largest = array[i];
-            }
-        }
-
-        System.out.println("The largest element in the array is: " + largest);
-
-        scanner.close();
-    }
+import java.util.*;
+public class GFG {
+	public static void main(String[] args)
+	{
+	    Scanner sc=new Scanner(System.in);
+		String str = sc.nextLine();
+		String[] split = str.split(" ");
+		for (int i = 0; i < split.length; i++)
+			System.out.println(split[i]);
+	}
 }
-
 ```
-
-
-
-
-
 
 
 ## OUTPUT:
 
-<img width="761" alt="image" src="https://github.com/user-attachments/assets/815af82b-dc82-46f2-b13f-96ce82432fbd" />
-
+![image](https://github.com/user-attachments/assets/75834d6e-4726-4fab-a784-700c00296ddc)
 
 
 ## RESULT:
-Thus the java program that returns the sum of all the values in a 2D array was executed successfully.
+Thus the java program using StringTokenizer class that tokenizes a string "My name is Java Programming" on the basis of whitespace was executed successfully.
