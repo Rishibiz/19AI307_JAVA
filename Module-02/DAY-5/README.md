@@ -1,56 +1,80 @@
-# Ex.No:3(E)  STRINGBUILDER OBJECT REFERENCE IN JAVA
+# Ex.No:2(E) ACCESS MODIFIERS
+
+## QUESTION:
+Create a class Calculator with: One non-static method add(int a, int b) that returns the sum, One static method info() that says "Calculator is ready".
 
 ## AIM:
-To write a java program to calculate the number of tokens present in the tokenizer string.
+To write a Java program that defines a class Calculator with one non-static method for addition and one static method for displaying information.
 
 ## ALGORITHM :
-Step 1: Start
-Step 2: Import the required classes:
-import java.util.* for Scanner and StringTokenizer.
-Step 3: Create the Main class.
-Step 4: Inside the main method:
+1.	Start the program.
+2.	Import the necessary package 'java.util'
+3.	Create a class named Calculator.
+4. Define a non-static method add(int a, int b) that returns the sum.
+5. Define a static method info() that prints "Calculator is ready".
+6. In main(), call the static method directly and the non-static method using an object.
+7. Display the result.
 
-a. Create a Scanner object to read user input.
 
-b. Read a full line of text input from the user using nextLine().
 
-c. Create a StringTokenizer object with the input string as its argument.
 
-d. Use countTokens() method to count the number of tokens (words separated by whitespace by default).
 
-e. Print the total number of tokens.
-
-Step 5: End
 ## PROGRAM:
  ```
-/*
-Program to implement a StringBuilder Object Reference in Java
-Developed by: RISHI CHANDRAN R
-RegisterNumber: 212223043005
-*/
-```
-
-## Sourcecode.java:
+Program to implement a class & objects using Java
 
 ```
-import java.util.*;
-public class Main
-{
-    public static void main(String[]args)
-  {
-        Scanner scan = new Scanner(System.in);
-        String name = scan.nextLine();
-        StringTokenizer st = new StringTokenizer(name);
-        System.out.println("Total number of Tokens: "+st.countTokens());
-   }
+
+## SOURCE CODE:
+
+```
+import java.util.Scanner;
+
+class Calculator {
+
+    // Non-static method to add two numbers
+    int add(int a, int b) {
+        return a + b;
+    }
+
+    // Static method to display info
+    static void info() {
+        System.out.println("Calculator is ready");
+    }
 }
 
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int num1 = sc.nextInt();
+        int num2 = sc.nextInt();
+
+        // Call static method
+        Calculator.info();
+
+        // Create object to call non-static method
+        Calculator calc = new Calculator();
+        int sum = calc.add(num1, num2);
+
+        System.out.println("Sum: " + sum);
+
+        // Do not close scanner in online judges
+    }
+}
 ```
+
+
+
+
 
 ## OUTPUT:
 
-![image](https://github.com/user-attachments/assets/d9e530aa-7f1f-4ce1-9845-c4a69c78b3d1)
+<img width="1242" height="363" alt="image" src="https://github.com/user-attachments/assets/e1390ea8-ebc1-4046-adaa-9d6c83a69a27" />
+
 
 
 ## RESULT:
-Thus the Java program successfully has calculate the number of tokens present in the tokenizer string.
+The program successfully demonstrates the use of static and non-static methods in a class.
+
+
